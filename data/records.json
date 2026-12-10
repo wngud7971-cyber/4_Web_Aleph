@@ -15388,5 +15388,176 @@
         "premium_pct": 1.8389
       }
     }
+  },
+  {
+    "date": "2026-12-10",
+    "retrieved_at": "2026-12-10T13:47:55.522Z",
+    "timezone": "Asia/Seoul",
+    "fx": {
+      "source": "Frankfurter (ECB reference rate)",
+      "source_url": "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=USD,GBP,JPY,KRW",
+      "rates": {
+        "GBP": 0.8339,
+        "JPY": 175.38,
+        "KRW": 1435.52,
+        "USD": 1.088
+      },
+      "source_observed_at": "2026-12-09"
+    },
+    "assets": {
+      "bitcoin": {
+        "label": "비트코인",
+        "domestic": {
+          "source": "Upbit",
+          "source_url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC,KRW-ETH,KRW-XRP",
+          "price_krw": 65030000,
+          "unit": "KRW",
+          "source_observed_at": "2026-12-10T13:47:51.901Z"
+        },
+        "global": {
+          "source": "CoinGecko",
+          "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,ripple&vs_currencies=usd,eur,gbp,jpy&include_last_updated_at=true",
+          "unit": "USD (외 3개 통화)",
+          "source_observed_at": "2026-12-10T13:47:50.000Z"
+        },
+        "hubs": [
+          {
+            "key": "usd",
+            "label": "뉴욕",
+            "currency": "USD",
+            "price": 48116,
+            "implied_krw": 63484816.47,
+            "premium_pct": 2.4339
+          },
+          {
+            "key": "eur",
+            "label": "프랑크푸르트",
+            "currency": "EUR",
+            "price": 44354,
+            "implied_krw": 63671054.08,
+            "premium_pct": 2.1343
+          },
+          {
+            "key": "gbp",
+            "label": "런던",
+            "currency": "GBP",
+            "price": 36985,
+            "implied_krw": 63667954.43,
+            "premium_pct": 2.1393
+          },
+          {
+            "key": "jpy",
+            "label": "도쿄",
+            "currency": "JPY",
+            "price": 7755253,
+            "implied_krw": 63478280.23,
+            "premium_pct": 2.4445
+          }
+        ],
+        "premium_pct": 2.4339
+      },
+      "ethereum": {
+        "label": "이더리움",
+        "domestic": {
+          "source": "Upbit",
+          "source_url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC,KRW-ETH,KRW-XRP",
+          "price_krw": 1987000,
+          "unit": "KRW",
+          "source_observed_at": "2026-12-10T13:47:54.171Z"
+        },
+        "global": {
+          "source": "CoinGecko",
+          "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,ripple&vs_currencies=usd,eur,gbp,jpy&include_last_updated_at=true",
+          "unit": "USD (외 3개 통화)",
+          "source_observed_at": "2026-12-10T13:47:50.000Z"
+        },
+        "hubs": [
+          {
+            "key": "usd",
+            "label": "뉴욕",
+            "currency": "USD",
+            "price": 1470.98,
+            "implied_krw": 1940828.32,
+            "premium_pct": 2.379
+          },
+          {
+            "key": "eur",
+            "label": "프랑크푸르트",
+            "currency": "EUR",
+            "price": 1355.98,
+            "implied_krw": 1946536.41,
+            "premium_pct": 2.0787
+          },
+          {
+            "key": "gbp",
+            "label": "런던",
+            "currency": "GBP",
+            "price": 1130.68,
+            "implied_krw": 1946412.94,
+            "premium_pct": 2.0852
+          },
+          {
+            "key": "jpy",
+            "label": "도쿄",
+            "currency": "JPY",
+            "price": 237090,
+            "implied_krw": 1940628.56,
+            "premium_pct": 2.3895
+          }
+        ],
+        "premium_pct": 2.379
+      },
+      "ripple": {
+        "label": "리플",
+        "domestic": {
+          "source": "Upbit",
+          "source_url": "https://api.upbit.com/v1/ticker?markets=KRW-BTC,KRW-ETH,KRW-XRP",
+          "price_krw": 1087,
+          "unit": "KRW",
+          "source_observed_at": "2026-12-10T13:47:52.523Z"
+        },
+        "global": {
+          "source": "CoinGecko",
+          "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,ripple&vs_currencies=usd,eur,gbp,jpy&include_last_updated_at=true",
+          "unit": "USD (외 3개 통화)",
+          "source_observed_at": "2026-12-10T13:47:50.000Z"
+        },
+        "hubs": [
+          {
+            "key": "usd",
+            "label": "뉴욕",
+            "currency": "USD",
+            "price": 0.804236,
+            "implied_krw": 1061.12,
+            "premium_pct": 2.4391
+          },
+          {
+            "key": "eur",
+            "label": "프랑크푸르트",
+            "currency": "EUR",
+            "price": 0.741364,
+            "implied_krw": 1064.24,
+            "premium_pct": 2.1383
+          },
+          {
+            "key": "gbp",
+            "label": "런던",
+            "currency": "GBP",
+            "price": 0.618183,
+            "implied_krw": 1064.17,
+            "premium_pct": 2.145
+          },
+          {
+            "key": "jpy",
+            "label": "도쿄",
+            "currency": "JPY",
+            "price": 129.63,
+            "implied_krw": 1061.05,
+            "premium_pct": 2.446
+          }
+        ],
+        "premium_pct": 2.4391
+      }
+    }
   }
 ]
